@@ -1,0 +1,1 @@
+This folder contains our initial written proposal for our project topic, including an explanation of the dataset and our plans for how to center the project around it.

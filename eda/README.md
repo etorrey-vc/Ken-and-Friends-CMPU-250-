@@ -1,0 +1,1 @@
+This folder is home to the Exploratory Data Analysis for this project, or the "EDA". It is our intial venture into the dataset.

@@ -1,0 +1,1 @@
+This folder contains a write-up we put together for Group 6's project on the impact of the proliferation of AI on cyberattacks/cybersecurity. They did a great job and we're excited to see their final project.

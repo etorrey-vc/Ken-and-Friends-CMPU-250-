@@ -1,0 +1,1 @@
+In this folder are two versions (.pdf and .pptx) of the presentation of our project that we gave on 12/2. Since presenting on the project, we have made some small but important and necessary changes to the final report.
